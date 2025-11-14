@@ -1,0 +1,22 @@
+# Core Google API dependencies
+google-api-python-client>=1.7.3
+google-auth>=1.5.0,<2.0.0
+google-auth-oauthlib>=0.2.0
+
+# Data processing and utilities
+pandas>=2.1.0
+python-dateutil>=2.7.3
+psutil>=5.9.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+backoff>=2.2.0
+
+# Forecasting and visualization (optional, for prophet-based forecasting)
+prophet>=1.1.0
+plotly>=5.0.0
+matplotlib>=3.5.0
+
+# HTML processing (optional, for visualization tools)
+beautifulsoup4>=4.9.0
+requests>=2.25.0
+Pillow>=9.0.0

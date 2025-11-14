@@ -1,0 +1,100 @@
+# Credentials and Secrets
+*.env
+.env*
+!.env.example
+*_secrets.json
+*credentials*.json
+*credentials*.dat
+*.key
+*.pem
+gscTokens.csv*
+*.enc
+*token*.json
+*oauth*.json
+
+# Client Data - NEVER commit real data
+data/*/
+!data/example/
+!data/.gitkeep
+combined_*.csv
+checkpoint_*.json
+progress_*.json
+search_console_data_*.csv
+
+# Output Files (may contain client info)
+outputs/*.html
+outputs/*.png
+outputs/*.json
+!outputs/.gitkeep
+vis_outputs/
+forecast_*.html
+
+# Large CSV Files
+*.csv
+!data/example/*.csv
+
+# Logs
+*.log
+*.log.*
+
+# Virtual Environment
+venv/
+env/
+.env/
+*.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Project specific
+config/*.json
+config/.env*
+!config/.env.example
+!config/README.md
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Documentation builds
+docs/_build/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Internal/Refactoring Documentation (not for public repo)
+*REFACTOR*.md
+*SUMMARY*.md

@@ -1,0 +1,13 @@
+Date,Query,Page,Clicks,Impressions,CTR,Position
+2024-01-01,seo tools,https://example.com/seo-tools,42,850,4.94%,3.2
+2024-01-01,search console api,https://example.com/api-docs,28,420,6.67%,2.8
+2024-01-01,website analytics,https://example.com/analytics,35,680,5.15%,4.1
+2024-01-02,seo tools,https://example.com/seo-tools,45,920,4.89%,3.1
+2024-01-02,search console api,https://example.com/api-docs,31,450,6.89%,2.7
+2024-01-02,website analytics,https://example.com/analytics,38,720,5.28%,3.9
+2024-01-03,seo tools,https://example.com/seo-tools,41,880,4.66%,3.3
+2024-01-03,search console api,https://example.com/api-docs,29,440,6.59%,2.9
+2024-01-03,website analytics,https://example.com/analytics,36,700,5.14%,4.0
+2024-01-04,seo tools,https://example.com/seo-tools,47,950,4.95%,3.0
+2024-01-04,search console api,https://example.com/api-docs,33,480,6.88%,2.6
+2024-01-04,website analytics,https://example.com/analytics,40,750,5.33%,3.8
